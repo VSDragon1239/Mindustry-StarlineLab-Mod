@@ -45,7 +45,7 @@ public class StarlineLabMod extends Mod{
                 dialog.cont.add("behold").row();
                 //mod sprites are prefixed with the mod name (this mod is called 'example-java-mod' in its config)
                 dialog.cont.image(Core.atlas.find("starline-lab-frog")).pad(20f).row();
-                dialog.cont.button("Джонни, я тебя ВИЖУ!!!", dialog::hide).size(200f, 50f);
+                dialog.cont.button("Джонни, я тебя ВИЖУ!!! / Jonny, I See You!!!", dialog::hide).size(200f, 50f);
                 dialog.show();
             });
         });
