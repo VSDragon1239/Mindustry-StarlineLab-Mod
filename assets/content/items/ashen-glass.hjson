@@ -1,0 +1,11 @@
+name: ashen-glass
+color: d8d0ff
+hardness: 2
+cost: 0.8
+description: "Стекло с примесью пепла. Хрупкое, но отлично подходит для ночных схем и изоляции."
+
+shownPlanets: [ noctis ]
+research: {
+  parent: ashen-sand
+  planet: noctis
+}

@@ -1,0 +1,10 @@
+// content/items/ashen-sand.hjson
+color: "c9b49a"
+cost: 0.3
+hardness: 0
+
+shownPlanets: [ noctis ]
+research: {
+  parent: core-noctis
+  planet: noctis
+}

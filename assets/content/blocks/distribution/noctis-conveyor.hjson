@@ -1,0 +1,20 @@
+// content/blocks/distribution/noctis-conveyor.hjson
+type: Conveyor
+category: distribution
+
+health: 60
+buildVisibility: shown
+
+speed: 0.07
+displayedSpeed: 7
+
+requirements: [
+  noctium/1
+]
+
+shownPlanets: [ noctis ]
+research: {
+  parent: noctis-borer
+  planet: noctis
+}
+

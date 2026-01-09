@@ -1,0 +1,9 @@
+color: "b08cff"
+cost: 0.6
+hardness: 1
+
+shownPlanets: [ noctis ]
+research: {
+  parent: core-noctis
+  planet: noctis
+}

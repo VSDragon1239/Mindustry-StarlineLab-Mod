@@ -1,0 +1,39 @@
+parent: serpulo
+
+itemWhitelist: [
+  copper, lead, coal, graphite, titanium, thorium, silicon, plastanium, phase-fabric, surge-alloy,
+  noctium, umbrium
+]
+
+radius: 1.15
+orbitRadius: 65
+orbitTime: 1800
+sectorSize: 4
+defaultCore: core-noctis
+
+
+// allowLaunchToNumbered: false     // пока живём на пресет-картах, без процедурки
+// allowSelfSectorLaunch: false     // чтобы ускорители не “пробивали” на рандом-сектор
+// allowSectorInvasion: false       // инвазии баз пока выключим (добавим позже)
+allowWaves: true
+
+
+generator: mindustry.maps.planet.SerpuloPlanetGenerator
+
+
+visible: true
+accessible: true
+alwaysUnlocked: true
+startSector: 1
+
+allowLaunchToNumbered: false
+allowLaunchSchematics: true
+
+bloom: false
+updateLighting: false
+atmosphereRadIn: 0
+atmosphereRadOut: 0
+atmosphereColor: "00000000"
+iconColor: "5c5c5c"
+
+

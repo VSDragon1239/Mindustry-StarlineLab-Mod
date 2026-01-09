@@ -1,0 +1,15 @@
+// content/blocks/defense/moonarium-big-wall.hjson
+type: Wall
+name: "Moonarium Big Wall"
+description: "High durability wall with energy resistance."
+health: 3000
+size: 3
+armor: 3
+
+mapColor: "b08cff"
+lightColor: "b08cff"
+
+requirements: [
+  moonarium/225
+]
+category: defense

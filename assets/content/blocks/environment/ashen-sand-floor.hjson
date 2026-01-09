@@ -1,0 +1,6 @@
+// content/blocks/environment/ashen-sand-floor.hjson
+type: Floor
+itemDrop: ashen-sand
+variants: 1
+mapColor: "c9b49a"
+speedMultiplier: 0.95

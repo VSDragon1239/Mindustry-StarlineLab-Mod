@@ -1,0 +1,23 @@
+name: noctis-generator
+type: ConsumeGenerator
+category: power
+size: 2
+health: 240
+
+powerProduction: 1.2
+itemDuration: 90
+
+requirements: [ noctium/45, umbrium/12, ashen-sand/20 ]
+research: {
+  parent: noctis-borer
+  planet: noctis
+  requirements: [
+    noctium/500
+  ]
+}
+
+consumes: {
+  items: { items: [ noctium/1 ] }
+}
+
+description: "Ночной генератор. Сжигает ночной металл и выдаёт энергию для ранних производств."

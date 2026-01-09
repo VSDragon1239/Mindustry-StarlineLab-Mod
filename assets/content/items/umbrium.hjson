@@ -1,0 +1,10 @@
+// content/items/umbrium.hjson
+color: "6b5b7d"
+cost: 0.9
+hardness: 1
+
+shownPlanets: [ noctis ]
+research: {
+  parent: noctium
+  planet: noctis
+}

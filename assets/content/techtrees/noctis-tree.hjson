@@ -1,0 +1,13 @@
+planet: noctis
+root: {
+  node: core-noctis
+  planet: noctis
+  children: [
+    {
+      node: noctis-conveyor
+      children: [
+        { node: ashen-glass-smelter }
+      ]
+    }
+  ]
+}

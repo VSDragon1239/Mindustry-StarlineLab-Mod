@@ -1,0 +1,38 @@
+type: GenericCrafter
+size: 3
+health: 1600
+category: crafting
+buildVisibility: shown
+
+craftTime: 90
+outputItem: ashen-glass/3
+
+itemCapacity: 60
+
+requirements: [
+  noctium/160
+  ashen-sand/120
+  umbrium/70
+]
+
+shownPlanets: [ noctis ]
+
+research: {
+  parent: noctis-conveyor
+  planet: noctis
+  requirements: [
+    noctium/500
+  ]
+}
+
+
+
+consumes: {
+  items: [
+    ashen-sand/6
+    umbrium/3
+  ]
+  power: 2.0
+}
+
+description: "Промышленная плавильня пепельного стекла. Быстрее и эффективнее, но требует серьёзной энергетики."

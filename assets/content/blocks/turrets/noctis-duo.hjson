@@ -1,0 +1,57 @@
+type: ItemTurret
+category: turret
+size: 1
+
+reload: 20
+range: 110
+inaccuracy: 2
+
+requirements: [
+  noctium/35
+  umbrium/25
+]
+
+ammoTypes: {
+  noctium: {
+    type: BasicBulletType
+    speed: 3.2
+    lifetime: 55
+    damage: 8
+    width: 7
+    height: 9
+    shootEffect: shootSmall
+    smokeEffect: shootSmallSmoke
+  }
+}
+
+research: {
+  parent: noctis-core
+  planet: noctis
+  requirements: [
+    noctium/500
+  ]
+}
+
+drawer: {
+  type: DrawTurret
+  //basePrefix: noctis-
+  parts: [
+    {
+      type: RegionPart
+      suffix: -barrel-l
+      progress: recoil
+      moveY: -1.5
+      mirror: false
+      under: true
+      x: -2
+    }
+    {
+      type: RegionPart
+      suffix: -barrel-r
+      progress: recoil
+      moveY: -1.5
+      mirror: false
+      x: 2
+    }
+  ]
+}

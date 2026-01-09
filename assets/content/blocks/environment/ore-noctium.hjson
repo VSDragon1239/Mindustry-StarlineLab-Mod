@@ -1,0 +1,5 @@
+// content/blocks/environment/ore-noctium.hjson
+type: OreBlock
+itemDrop: noctium
+variants: 1
+mapColor: "b08cff"

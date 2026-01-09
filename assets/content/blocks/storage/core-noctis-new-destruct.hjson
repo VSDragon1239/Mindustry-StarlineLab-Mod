@@ -1,0 +1,16 @@
+type: CoreBlock
+name: Разбитое Ядро «Найттис MK2»
+description: Начальное ядро для экспедиций на Затерянный Найттис.
+health: 1100
+itemCapacity: 4950
+size: 3
+category: effect
+unitType: alpha
+requirements: [
+  noctium/10000
+  ashen-sand/8000
+]
+research: {
+  parent: core-noctis
+  planet: noctis
+}

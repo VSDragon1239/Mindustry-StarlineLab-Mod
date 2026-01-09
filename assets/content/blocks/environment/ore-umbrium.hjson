@@ -1,0 +1,5 @@
+// content/blocks/environment/ore-umbrium.hjson
+type: OreBlock
+itemDrop: umbrium
+variants: 1
+mapColor: "6b5b7d"

@@ -1,0 +1,58 @@
+// content/blocks/turrets/noctis-scatter.hjson
+type: ItemTurret
+category: turret
+size: 2
+
+targetGround: false
+targetAir: true
+
+reload: 15
+range: 150
+inaccuracy: 6
+
+requirements: [
+  noctium/45
+  umbrium/40
+  ashen-sand/30
+]
+
+ammoTypes: {
+  umbrium: {
+    type: FlakBulletType
+    speed: 3.6
+    lifetime: 55
+
+    damage: 3
+    splashDamage: 18
+    splashDamageRadius: 24
+
+    fragBullets: 6
+    fragBullet: {
+      type: BasicBulletType
+      speed: 2.8
+      lifetime: 22
+      damage: 4
+    }
+  }
+}
+
+research: {
+  parent: noctis-duo
+  planet: noctis
+  requirements: [
+    noctium/500
+  ]
+}
+
+drawer: {
+  type: DrawTurret
+  baseSuffix: -base
+  parts: [
+    {
+      type: RegionPart
+      suffix: -mid
+      progress: recoil
+      moveY: -1.5
+    }
+  ]
+}

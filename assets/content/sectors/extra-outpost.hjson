@@ -1,0 +1,20 @@
+localizedName: "Тайный Аванпост"
+description: "Новый сектор, добавленный на чужую планету."
+
+// Укажите ID планеты, на которую хотите добавить сектор
+// Например: serpulo, tantree или ID планеты из другого мода
+planet: new-horizon-midantha
+
+// Номер сектора на сетке планеты (нужно подбирать свободный)
+sector: 0
+
+difficulty: 5
+captureWave: 40
+
+research: {
+  parent: core-noctis
+  planet: new-horizon-midantha
+}
+
+// Если вы используете готовую карту из папки maps
+map: noctis-landing-0

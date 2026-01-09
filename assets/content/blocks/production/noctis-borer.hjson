@@ -1,0 +1,18 @@
+// content/blocks/production/noctis-borer.hjson
+type: Drill
+category: production
+size: 2
+
+tier: 2
+drillTime: 240
+itemCapacity: 10
+
+requirements: [
+  noctium/12
+]
+
+shownPlanets: [ noctis ]
+research: {
+  parent: core-noctis
+  planet: noctis
+}

@@ -1,0 +1,23 @@
+planet: noctis
+sector: 2
+
+// Чтобы можно было сесть сразу
+alwaysUnlocked: false
+requireUnlock: true
+
+research: {
+  parent: noctis-landing-0
+  planet: noctis
+}
+
+// “Ночь” без попыток ruleSetter
+noLighting: true
+
+// Баланс на старте
+difficulty: 2
+captureWave: 20
+addStartingItems: true
+
+// Разрешаем игроку выбирать стартовый груз/схему (можно ужесточить потом)
+allowLaunchLoadout: true
+allowLaunchSchematics: true
